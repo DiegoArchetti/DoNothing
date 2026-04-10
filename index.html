@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DoNothing™ — It does nothing. Perfectly.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,400;1,14..32,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1 class="hero__title reveal">DoNothing<span class="tm">™</span></h1>
+    <p class="hero__tagline reveal reveal--d1">It does nothing. And it does it perfectly.</p>
+    <p class="hero__award reveal reveal--d2">🏆 Voted most useless software of the year since 2026</p>
+
+    <div class="hero__cta reveal reveal--d3">
+      <button type="button" class="btn btn--ghost" id="btn-nothing" aria-busy="false">
+        <span class="btn__label">Start doing nothing</span>
+        <span class="btn__loader" hidden>
+          <span class="spinner" aria-hidden="true"></span>
+          <span>Doing nothing…</span>
+        </span>
+      </button>
+      <p class="cta-result" id="cta-result" role="status" aria-live="polite" hidden></p>
+    </div>
+  </header>
+
+  <section class="stats reveal reveal--d4" aria-label="Useless statistics">
+    <div class="stats__inner">
+      <div class="stat">
+        <span class="stat__label">Time lost on this page</span>
+        <span class="stat__value" id="time-wasted">0s</span>
+      </div>
+      <div class="stat">
+        <span class="stat__label">Productivity</span>
+        <span class="stat__value stat__value--muted">0%</span>
+      </div>
+      <div class="stat">
+        <span class="stat__label">Tasks completed</span>
+        <span class="stat__value stat__value--muted">0</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="plans" aria-labelledby="plans-heading">
+    <h2 id="plans-heading" class="plans__heading reveal">Choose your level of inactivity</h2>
+    <div class="plans__grid">
+      <article class="plan-card reveal reveal--d1">
+        <h3 class="plan-card__title">DoNothing Free</h3>
+        <p class="plan-card__tagline">Nothing, for free.</p>
+        <p class="plan-card__price">Free</p>
+        <ul class="plan-card__features">
+          <li>Does absolutely nothing</li>
+          <li>Guaranteed empty interface</li>
+          <li>0 features included</li>
+          <li>Non-existent 24/7 support</li>
+        </ul>
+        <button type="button" class="btn btn--gradient btn--block">Start for free</button>
+      </article>
+
+      <div class="plan-card__wrap reveal reveal--d2">
+        <span class="plan-card__pill">Most popular</span>
+        <article class="plan-card plan-card--featured">
+          <h3 class="plan-card__title">DoNothing Premium</h3>
+          <p class="plan-card__tagline">Nothing, but with style.</p>
+          <p class="plan-card__price">4.99€ <span class="plan-card__period">/month</span></p>
+          <ul class="plan-card__features">
+            <li>Does nothing, but premium</li>
+            <li>Visible Premium badge</li>
+            <li>Ad-free (like the free version)</li>
+            <li>Increased personal pride</li>
+            <li>Bragging rights</li>
+          </ul>
+          <button type="button" class="btn btn--gradient btn--block">Go Premium</button>
+        </article>
+      </div>
+
+      <article class="plan-card reveal reveal--d3">
+        <h3 class="plan-card__title">DoNothing Ultimate</h3>
+        <p class="plan-card__tagline">Irrefutable proof of your financial success.</p>
+        <p class="plan-card__price">19.99€ <span class="plan-card__period">/month</span></p>
+        <ul class="plan-card__features">
+          <li>Full access to nothingness</li>
+          <li>Certified Ultimate badge</li>
+          <li>Absolute priority over absolutely nothing</li>
+          <li>Advanced symbolic recognition</li>
+          <li>Optional existential validation</li>
+          <li>Non-contractual moral superiority</li>
+          <li>Career boost for your resume</li>
+        </ul>
+        <button type="button" class="btn btn--gradient btn--block">Join the elite</button>
+      </article>
+    </div>
+  </section>
+
+  <footer class="footer reveal">
+    <p>© <span id="year"></span> DoNothing™ — All rights reserved. (There aren’t any.)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
