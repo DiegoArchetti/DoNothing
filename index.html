@@ -57,7 +57,7 @@
           <li>0 features included</li>
           <li>Non-existent 24/7 support</li>
         </ul>
-        <button type="button" class="btn btn--gradient btn--block">Start for free</button>
+        <button type="button" class="btn btn--gradient btn--block" id="btn-start-free">Start for free</button>
       </article>
 
       <div class="plan-card__wrap reveal reveal--d2">
@@ -73,7 +73,7 @@
             <li>Increased personal pride</li>
             <li>Bragging rights</li>
           </ul>
-          <button type="button" class="btn btn--gradient btn--block">Go Premium</button>
+          <button type="button" class="btn btn--gradient btn--block" id="btn-go-premium">Go Premium</button>
         </article>
       </div>
 
@@ -90,10 +90,19 @@
           <li>Non-contractual moral superiority</li>
           <li>Career boost for your resume</li>
         </ul>
-        <button type="button" class="btn btn--gradient btn--block">Join the elite</button>
+        <button type="button" class="btn btn--gradient btn--block" id="btn-join-elite">Join the elite</button>
       </article>
     </div>
   </section>
+
+  <dialog class="premium-popup" id="plan-popup" aria-labelledby="plan-popup-msg">
+    <div class="premium-popup__panel">
+      <p class="premium-popup__msg" id="plan-popup-msg"></p>
+      <form method="dialog" class="premium-popup__form">
+        <button type="submit" class="btn btn--gradient premium-popup__ok" id="plan-popup-close">OK</button>
+      </form>
+    </div>
+  </dialog>
 
   <footer class="footer reveal">
     <p>© <span id="year"></span> DoNothing™ — All rights reserved. (There aren’t any.)</p>
